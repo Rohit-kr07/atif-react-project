@@ -2,7 +2,7 @@
 export const SecurityStyle = {
     box1: {
         width: "900px",
-        height: "550px",
+        height: "630px",
         border: "1px solid #4ECDC4",
         marginTop: "40px",
         marginLeft: "35px",
@@ -10,7 +10,7 @@ export const SecurityStyle = {
         borderRadius: "30px",
         boxShadow: "0px 4px 10px #4ecdc550",
         boxSizing: "border-box",
-        overflowX: "auto",
+        // overflowX: "auto",
         // overflowY: "auto",
         paddingBottom: "20px",
     },
@@ -19,7 +19,7 @@ export const SecurityStyle = {
         fontSize: "24px",
         fontWeight: "bold",
         marginTop: "25px",
-        marginLeft: "30px",
+        marginLeft: "52px",
         marginBottom: "25px",
         color: "#222222",
     },
@@ -157,12 +157,12 @@ export const SecurityStyle = {
         flex: 1,
         minWidth: "0px",
         height: "120px",
-        border: "1px solid #E1E6E8",
+        border: "1px solid #4ECDC4",
         borderRadius: "15px",
-        backgroundColor: "#FBFBFF",
+        backgroundColor: "#F1F3F4",
         display: "flex",
         flexDirection: "column",
-        alignItems: "center",
+        paddingLeft: "20px",
         justifyContent: "center",
         boxSizing: "border-box",
     },
@@ -178,7 +178,7 @@ export const SecurityStyle = {
         color: "#666666",
         marginTop: "5px",
         marginBottom: "5px",
-        textAlign: "center",
+       
     },
 
     date: {
@@ -187,6 +187,6 @@ export const SecurityStyle = {
         color: "#222222",
         marginTop: "3px",
         marginBottom: "0px",
-        textAlign: "center",
+        
     },
 };

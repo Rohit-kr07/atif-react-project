@@ -14,4 +14,4 @@ const HelpSupportpage = () => {
         </div>
     )
 }
-export default HelpSupportpage
+export default HelpSupportpage;

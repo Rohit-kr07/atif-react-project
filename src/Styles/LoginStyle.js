@@ -145,15 +145,17 @@ export const Logincss = {
     },
 
     signupText: {
-        textAlign: "center",
+        
         marginTop: "25px",
         fontSize: "14px",
         color: "#666666",
+        marginLeft: "20px",
     },
 
     signupLink: {
         color: "#4ECDC4",
-        fontWeight: "700",
+        fontWeight: "400",
         textDecoration: "none",
+        
     },
 };

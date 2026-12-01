@@ -31,7 +31,7 @@ const Leftbox = () => {
                     </button>
                 </Link>
 
-                <Link to="/login">
+                <Link to="/loginpage">
                     <button style={Leftboxstyle.button1}>
                         I already have an account
                     </button>

@@ -4,7 +4,7 @@ export const AboutBoxStyle = {
         width: "600px",
         height: "550px",
         marginTop: "60px",
-        marginLeft: "420px",
+        marginLeft: "500px",
         fontFamily: "Arial",
         // border : "1px solid black",
       

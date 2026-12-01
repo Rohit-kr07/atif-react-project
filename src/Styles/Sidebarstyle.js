@@ -49,7 +49,7 @@ export const Sidebarstyle = {
 
     section: {
         paddingLeft: "17px",
-        paddingTop: "6px",
+        paddingTop: "16px",
         fontSize: "17px",
     },
 
@@ -58,7 +58,7 @@ export const Sidebarstyle = {
         display: "flex",
         flexDirection: "column",
         gap: "15px",
-        marginTop: "25px",
+        marginTop: "30px",
         marginLeft: "25px",
     },
 
@@ -103,7 +103,7 @@ export const Sidebarstyle = {
 
     account: {
         paddingLeft: "17px",
-        paddingTop: "55px",
+        paddingTop: "125px",
         fontSize: "17px",
     },
 
