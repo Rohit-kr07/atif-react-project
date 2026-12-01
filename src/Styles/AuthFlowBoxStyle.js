@@ -41,7 +41,7 @@ export const AuthFlowBoxStyle = {
         width: "40px",
         height: "40px",
         border: "none",
-        borderRadius: "50%",
+        borderRadius: "10px",
         backgroundColor: "#4ECDC4",
         color: "white",
         cursor: "pointer",
@@ -52,7 +52,7 @@ export const AuthFlowBoxStyle = {
         width: "40px",
         height: "40px",
         border: "none",
-        borderRadius: "50%",
+        borderRadius: "10px",
         backgroundColor: "#4ECDC4",
         color: "white",
         cursor: "pointer",
@@ -66,16 +66,16 @@ export const AuthFlowBoxStyle = {
     },
 
     threeswipee: {
-        width: "10px",
-        height: "10px",
-        borderRadius: "50%",
+        width: "20px",
+        height: "12px",
+        borderRadius: "20px",
         backgroundColor: "#4ECDC4",
     },
 
     threeswipe: {
-        width: "10px",
-        height: "10px",
-        borderRadius: "50%",
+        width: "20px",
+        height: "12px",
+        borderRadius: "20px",
         backgroundColor: "#D5D5D5",
     },
 

@@ -21,7 +21,7 @@ const Footer = () => {
 
                 <Navbutton label="Theme" />
 
-                <Link to="/login">
+                <Link to="/loginpage">
                     <Navbutton label="Login" />
                 </Link>
 

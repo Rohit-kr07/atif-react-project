@@ -2,7 +2,7 @@ export const LastBoxstyle = {
     container: {
         width: "1200px",
         // margin: "40px auto",\
-        marginLeft: "100px",
+        marginLeft: "190px",
         // border : "1px solid black",
         fontFamily: "Arial, sans-serif",
     },
@@ -18,6 +18,6 @@ export const LastBoxstyle = {
         display: "flex",
         flexWrap: "wrap",
         justifyContent: "center",
-        gap: "10px",
+        gap: "20px",
     },
 };

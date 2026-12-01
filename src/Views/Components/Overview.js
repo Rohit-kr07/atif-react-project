@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import { Overviewstyle } from "../../Styles/Overviewstyle";
 import Smallbox from "./Smallbox";
 const Overview = () => {
@@ -39,19 +40,22 @@ const Overview = () => {
             <p style={Overviewstyle.p5}>Quick Action</p>
 
             <div style={Overviewstyle.lastbox}>
+                <Link to= "/Profilepage" style={{textDecoration: "none", color: "black"}} >
                 <div style={Overviewstyle.lstbx1}>
                     <p style={Overviewstyle.hdng2}>Edit Profile</p>
                     <p style={Overviewstyle.upd}>
                         Update your personal information
                     </p>
                 </div>
-
+                </Link>
+                <Link to= "/Securitypage" style={{textDecoration: "none", color: "black"}}>
                 <div style={Overviewstyle.lstbx1}>
                     <p style={Overviewstyle.hdng2}>Change Password</p>
                     <p style={Overviewstyle.upd}>
                         Update your Account security
                     </p>
                 </div>
+                </Link>
             </div>
         </div>
     );

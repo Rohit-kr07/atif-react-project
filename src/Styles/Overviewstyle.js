@@ -1,14 +1,14 @@
 export const Overviewstyle = {
     box1: {
         width: "900px",
-        minHeight: "580px",
+        minHeight: "530px",
         boxSizing: "border-box",
         border: "1px solid #4ECDC4",
         marginTop: "40px",
         marginLeft: "35px",
         backgroundColor: "#FBFBFF",
         borderRadius: "30px",
-        boxShadow: "0px -3px 3px 0px #4ECDC4",
+        boxShadow: "0px -2px 3px 0px #4ECDC4",
         paddingBottom: "20px",
     },
 
@@ -31,6 +31,7 @@ export const Overviewstyle = {
         gap: "20px",
         display: "flex",
         marginTop: "35px",
+        
     },
 
     smlbx: {
@@ -39,6 +40,7 @@ export const Overviewstyle = {
         height: "160px",
         boxSizing: "border-box",
         border: "1px solid #4ECDC4",
+        backgroundColor: "#F1F3F4",
         borderRadius: "15px",
     },
 
@@ -71,23 +73,25 @@ export const Overviewstyle = {
 
     lastbox: {
         width: "calc(100% - 80px)",
-        minHeight: "160px",
+        minHeight: "130px",
         marginLeft: "40px",
         display: "flex",
         gap: "20px",
+        
     },
 
     lstbx1: {
-        flex: 1,
-        minWidth: 0,
-        height: "158px",
+        // flex: 1,
+        minWidth: "400px",
+        height: "120px",
         boxSizing: "border-box",
         border: "1px solid #4ECDC4",
         borderRadius: "15px",
         textAlign: "center",
-        paddingTop: "38px",
+        paddingTop: "19px",
         backgroundColor: "#F1F3F4",
         cursor: "pointer",
+        textDecoration: "none"
     },
 
     hdng2: {

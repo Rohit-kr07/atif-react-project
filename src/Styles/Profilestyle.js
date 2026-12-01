@@ -2,7 +2,7 @@
 export const Profilestyle = {
     box1: {
         width: "900px",
-        height: "550px",
+        height: "660px",
         border: "1px solid #4ECDC4",
         marginTop: "30px",
         marginLeft: "45px",

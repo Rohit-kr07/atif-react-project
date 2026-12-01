@@ -4,18 +4,17 @@ import { Link, useNavigate } from "react-router-dom";
 import { SignUpstyle } from "../../Styles/SignUpstyle";
 
 const Signup = () => {
+
     const [firstName, setFirstName] = useState("");
     const [lastName, setLastName] = useState("");
     const [email, setEmail] = useState("");
     const [password, setPassword] = useState("");
     const [confirmPassword, setConfirmPassword] = useState("");
     const [agree, setAgree] = useState(false);
-    const [message, setMessage] = useState("");
 
     const navigate = useNavigate();
 
     function handleSignup() {
-        
 
         if (
             firstName.trim() === "" ||
@@ -24,43 +23,42 @@ const Signup = () => {
             password === "" ||
             confirmPassword === ""
         ) {
-            setMessage("Please fill in all fields.");
+            alert("Please fill in all fields.");
             return;
         }
 
         if (!email.includes("@") || !email.includes(".")) {
-            setMessage("Please enter a valid email address.");
+            alert("Please enter a valid email address.");
             return;
         }
 
         if (password.length < 8) {
-            setMessage("Password must contain at least 8 characters.");
+            alert("Password must contain at least 8 characters.");
             return;
         }
 
         if (password !== confirmPassword) {
-            setMessage("Passwords do not match.");
+            alert("Passwords do not match.");
             return;
         }
 
         if (!agree) {
-            setMessage("Please agree to the Terms.");
+            alert("Please agree to the Terms.");
             return;
         }
 
         const user = {
             firstName: firstName.trim(),
             lastName: lastName.trim(),
-            email: email.trim()
+            email: email.trim(),
+            password: password.trim()
         };
 
         localStorage.setItem("user", JSON.stringify(user));
 
-        setMessage("Account created successfully!");
+        alert("Account created successfully!");
 
-        navigate("/loginpage", {
-            state: { email: email.trim() }
-        });
+        navigate("/loginpage");
     }
 
     return (
@@ -75,7 +73,7 @@ const Signup = () => {
                     Sign up to access the practice dashboard.
                 </p>
 
-                <div style={SignUpstyle.box1}>
+                <div style={SignUpstyle.box0}>
                     <div style={SignUpstyle.box2}>
                         <label style={SignUpstyle.label}>
                             First name:
@@ -86,6 +84,7 @@ const Signup = () => {
                             placeholder="Enter First Name"
                             style={SignUpstyle.input}
                             value={firstName}
+                            className="inputbox"
                             onChange={(e) =>
                                 setFirstName(e.target.value)
                             }
@@ -187,12 +186,6 @@ const Signup = () => {
                 >
                     Create Account
                 </button>
-
-                {message !== "" && (
-                    <p style={{ fontSize: "13px" }}>
-                        {message}
-                    </p>
-                )}
 
                 <div style={SignUpstyle.signInContainer}>
                     Already have account?{" "}
