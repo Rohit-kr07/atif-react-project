@@ -6,6 +6,8 @@ function Input(Inpbox) {
         <input
             type= "password"
             placeholder={Inpbox.placeholder}
+            value={Inpbox.value}
+            onChange={Inpbox.onChange}
             style={{
                 width: Inpbox.width,
                 height: Inpbox.height,

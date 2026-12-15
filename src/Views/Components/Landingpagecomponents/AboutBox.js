@@ -3,7 +3,7 @@ import { AboutBoxStyle } from "../../../Styles/AboutBoxStyle";
 
 const AboutBox = () => {
     return (
-        <div style={AboutBoxStyle.box3}>
+        <div id="about" style={AboutBoxStyle.box3}>
 
             <h1 style={AboutBoxStyle.abt}>
                 About This Project
