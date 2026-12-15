@@ -1,9 +1,60 @@
-
-import React from "react";
+import React, { useState } from "react";
 import { SecurityStyle } from "../../Styles/Securitystyle";
 import Input from "./InputComponent";
 
 const Security = () => {
+    const [currentPassword, setCurrentPassword] = useState("");
+    const [newPassword, setNewPassword] = useState("");
+    const [confirmPassword, setConfirmPassword] = useState("");
+
+    const handleClear = () => {
+        setCurrentPassword("");
+        setNewPassword("");
+        setConfirmPassword("");
+    };
+
+    const handleUpdate = () => {
+        const savedUser = JSON.parse(localStorage.getItem("user"));
+
+        if (!currentPassword || !newPassword || !confirmPassword) {
+            alert("Please fill all fields");
+            return;
+        }
+
+        if (!savedUser) {
+            alert("User account not found");
+            return;
+        }
+
+        if (currentPassword !== savedUser.password) {
+            alert("Current password is incorrect");
+            return;
+        }
+
+        if (newPassword.length < 6) {
+            alert("New password must be at least 6 characters");
+            return;
+        }
+
+        if (newPassword !== confirmPassword) {
+            alert("New password and confirm password do not match");
+            return;
+        }
+
+        if (currentPassword === newPassword) {
+            alert("New password must be different from current password");
+            return;
+        }
+
+        savedUser.password = newPassword;
+
+        localStorage.setItem("user", JSON.stringify(savedUser));
+
+        alert("Password updated successfully!");
+
+        handleClear();
+    };
+
     return (
         <div style={SecurityStyle.box1}>
             <h2 style={SecurityStyle.security}>
@@ -27,7 +78,8 @@ const Security = () => {
                         placeholder="Enter current password"
                         width="380px"
                         height="45px"
-                        // style={SecurityStyle.input}
+                        value={currentPassword}
+                        onChange={(e) => setCurrentPassword(e.target.value)}
                     />
                 </label>
 
@@ -38,7 +90,8 @@ const Security = () => {
                         placeholder="Minimum 6 characters"
                         width="380px"
                         height="45px"
-                        // style={SecurityStyle.input}
+                        value={newPassword}
+                        onChange={(e) => setNewPassword(e.target.value)}
                     />
                 </label>
             </div>
@@ -51,7 +104,8 @@ const Security = () => {
                         placeholder="Re-enter new password"
                         width="780px"
                         height="45px"
-                        // style={SecurityStyle.input}
+                        value={confirmPassword}
+                        onChange={(e) => setConfirmPassword(e.target.value)}
                     />
                 </label>
             </div>
@@ -63,6 +117,7 @@ const Security = () => {
                     <button
                         type="button"
                         style={SecurityStyle.btn1}
+                        onClick={handleClear}
                     >
                         Clear
                     </button>
@@ -70,6 +125,7 @@ const Security = () => {
                     <button
                         type="button"
                         style={SecurityStyle.btn2}
+                        onClick={handleUpdate}
                     >
                         Update Password
                     </button>

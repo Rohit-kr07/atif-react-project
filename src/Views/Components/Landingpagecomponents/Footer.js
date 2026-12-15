@@ -15,9 +15,13 @@ const Footer = () => {
 
             <div style={Navbuttonstyle.box1}>
 
-                <Navbutton label="About" />
+                <Navbutton label="About" onClick={() => {
+                    document.getElementById("about").scrollIntoView({behavior: "smooth", block:"center"})
+                }} />
 
-                <Navbutton label="Services" />
+                <Navbutton label="Services" onClick={() => {
+                    document.getElementById("whatsinclude").scrollIntoView({behavior: "smooth"})
+                }} />
 
                 <Navbutton label="Theme" />
 

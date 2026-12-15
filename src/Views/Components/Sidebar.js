@@ -1,23 +1,35 @@
 
-import React, { useState } from "react";
+import React from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Sidebarstyle } from "../../Styles/Sidebarstyle";
 
 const Sidebar = () => {
 
     const location = useLocation();
-   
+
+    const user = JSON.parse(localStorage.getItem("user"));
+
+    const firstName = user.firstName;
+    const lastName = user.lastName;
+    const email = user.email;
+
+    const initials = firstName.charAt(0) + lastName.charAt(0);
 
     return (
         <div style={{ ...Sidebarstyle.box, height: "770px" }}>
 
             <div style={Sidebarstyle.demouser}>
-                <div style={Sidebarstyle.du}>DU</div>
+                <div style={Sidebarstyle.du}>
+                    {initials || "DU"}
+                </div>
 
                 <div>
-                    <p style={Sidebarstyle.p1}>Demo user</p>
+                    <p style={Sidebarstyle.p1}>
+                        {firstName} {lastName}
+                    </p>
+
                     <p style={Sidebarstyle.p2}>
-                        demo@webtech.practice
+                        {email}
                     </p>
                 </div>
             </div>
@@ -44,18 +56,9 @@ const Sidebar = () => {
                         ...(location.pathname === "/Profilepage"
                             ? Sidebarstyle.activeLink
                             : Sidebarstyle.link),
-
-                        // backgroundColor:
-                        //     hoveredLink === "Profile"
-                        //         ? "#E0F7F5"
-                        //         : location.pathname === "/Profilepage"
-                        //         ? "#F1F3F4"
-                        //         : "transparent",
-
                         textDecoration: "none",
                         transition: "background-color 0.3s ease",
                     }}
-
                 >
                     Profile settings
                 </Link>

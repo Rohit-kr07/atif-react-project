@@ -4,7 +4,7 @@ import Sixbox from "./Sixbox";
 
 function LastBox() {
     return (
-        <div style={LastBoxstyle.container}>
+        <div id="whatsinclude" style={LastBoxstyle.container}>
             <h2 style={LastBoxstyle.heading}>
                 What's Included
             </h2>

@@ -14,6 +14,18 @@ const Profile = () => {
     const [country, setCountry] = useState("");
     const [github, setGithub] = useState("");
 
+    const handleClear = () => {
+        setFullname("");
+        setDob("");
+        setEmail("");
+        setPhone("");
+        setStreet("");
+        setPincode("");
+        setCity("");
+        setCountry("");
+        setGithub("");
+    };
+
     const handleSave = (e) => {
         e.preventDefault();
 
@@ -92,21 +104,9 @@ const Profile = () => {
 
         localStorage.setItem("user", JSON.stringify(user1));
 
-        console.log(user1);
-
         alert("Profile settings changed successfully!");
-    };
 
-    const handleCancel = () => {
-        setFullname("");
-        setDob("");
-        setEmail("");
-        setPhone("");
-        setStreet("");
-        setPincode("");
-        setCity("");
-        setCountry("");
-        setGithub("");
+        handleClear();
     };
 
     return (
@@ -243,7 +243,7 @@ const Profile = () => {
 
                     <button
                         type="button"
-                        onClick={handleCancel}
+                        onClick={handleClear}
                         style={Profilestyle.btn1}
                     >
                         Cancel changes
